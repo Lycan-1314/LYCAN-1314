@@ -3,8 +3,6 @@
   🗡️ Woah, Im Sword!
 
   [straw](https://lycan1314.straw.page)
-  🗡️
-  [Me and My besties shared Straw](https://starburstplatonicness.straw.page)
   ☀️
   [ata](https://swordlycan.atabook.org/?page=1)
   🐾
