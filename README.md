@@ -10,6 +10,8 @@
   ⚔️ DBLS ALWAYS WELCOME!!!!
 
   ‼️‼️YANSWORD DNIUF, POST-TRAUMA SUBKIT DNI, Sword, Venomshank, Medkit, and Rocket yumes respectfully dniuf‼️‼️
+
+🚫‼️  I BLOCK VERY FREELY ‼️🚫
   
   ☀️ Kins - Main) Sword, Secondary) Mr Peabody, Others) Pest, and Winter(WoF)
   
